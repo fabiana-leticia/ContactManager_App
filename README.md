@@ -17,13 +17,13 @@ This is a simple contact manager I built in Python. You can save People's names,
   ### On Mac
   Open Terminal, go to your project folder and type:
 
-  ```bash
+ ```bash
 python3 contact_manager.py
 ```
 
 For the tests:
 
-```bash
+ ```bash
 python3 test.py
 python3 -m unittest test_collision.py
 ```
